@@ -1,0 +1,65 @@
+%===================================================================
+\section{Effective Hilbert Structure}
+\label{sec:hilbert}
+%===================================================================
+
+\subsection{The three coarse-grainings}
+\label{sec:coarse-grainings}
+
+The tensor-product Hilbert space is not assumed---it is derived from the selector structure through three physical coarse-grainings, each with a well-defined domain of validity:
+
+\textbf{CG1: Discretization} (continuous branches $\to$ discrete set). Each atom's continuous branch geometry is truncated to the relevant energy levels. \textit{Valid when} the relevant branches are well-separated in energy compared to the coupling $V$. \textit{Gained:} finite-dimensional algebra. \textit{Lost:} sub-branch structure, continuous spectral detail.
+
+\textbf{CG2: Complexification} (real weights $\to$ complex amplitudes). The selector weights $W_i \geq 0$ (probability simplex) are promoted to complex amplitudes $c_i \in \mathbb{C}$ (unit sphere). \textit{Valid when} decoherence is slow compared to the coupling timescale $\hbar/V$. \textit{Gained:} phases, interference, unitary time evolution. \textit{Lost:} positive-definiteness of weights.
+
+\textbf{CG3: Tensor product} (Cartesian product $\to$ $\otimes$ product). The composite branch set $\mathcal{B}_A \times \mathcal{B}_B$ is promoted to $\mathcal{H}_A \otimes \mathcal{H}_B$. \textit{Valid when} electron overlap between $A$ and $B$ is negligible. \textit{Gained:} entanglement, Bell states. \textit{Lost:} sub-system mixing (exchange effects).
+
+The Hilbert-space description is the special case of the selector framework that applies when all three coarse-grainings are valid simultaneously.
+
+\subsection{The four-level structure}
+
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+\textbf{Level} & \textbf{Content} & \textbf{Mathematical structure} \\
+\midrule
+0: Carrier geometry & Angular bundle $+$ radial sector & Continuous fiber bundle \\
+1: Selector law & Gate $\times$ weight $\times$ scale & Empirical law on geometry \\
+2: Composite selector & Signed superpositions of products & Discretized, real-valued mixing \\
+3: Hilbert space & $\mathcal{H}_A \otimes \mathcal{H}_B$, complex amplitudes & After CG1 $+$ CG2 $+$ CG3 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The selector framework provides Levels~0--2. The three coarse-grainings produce Level~3 from Level~2.
+
+\subsection{Superposition}
+
+A state $\ket{\psi} = c_1\ket{s_1} + c_2\ket{s_2}$ describes a scalar-motion entity that occupies both sheets of the covering fiber simultaneously. The two vibrational phases coexist; the entity is in both phases at once, as a vibrating string occupies both its upward and downward excursions simultaneously. Superposition is the natural state of a vibrational entity; ``collapse'' to a single outcome is the projection from the fiber to its base. \textit{Status: \textbf{I}.}
+
+\subsection{Inner product}
+
+The inner product on $V_b$ is derived from three physical inputs via Lemma~\ref{lem:Lp-uniqueness} and Corollary~\ref{cor:inner-product}. \textit{Status: \textbf{T}.}
+
+\subsection{Tensor products}
+
+For two spatially separated systems $A$ and $B$, the joint state space is $V_A \otimes V_B$. This is CG3, valid when electron overlap is negligible. The composite selector law on $\mathcal{B}_A \times \mathcal{B}_B$ induces the algebraic tensor product once overlap vanishes: spatial independence means independent branch sets, and the tensor product is the unique bilinear extension of the Cartesian product of branches to a vector space. When overlap is significant, CG3 breaks down and the tensor-product representation fails; the selector framework (Levels~0--2) still applies, but Level~3 does not. \textit{Status: \textbf{T} under the overlap condition already required for Level-3 validity.}
+
+\subsection{Unitary evolution}
+
+Time evolution in the temporal frame is governed by the Schr\"odinger equation, producing unitary evolution $\ket{\psi(t)} = e^{-iHt/\hbar}\ket{\psi(0)}$. Unitarity preserves the $L^2$ norm: $\|\psi(t)\| = \|\psi(0)\|$. This is the temporal-frame analog of energy conservation: unitary evolution preserves the total selector weight. \textit{Status: \textbf{I} (identification of Schr\"odinger evolution as time-region mechanics, following Nehru).}
+
+\subsection{What Hilbert space preserves and discards}
+
+\textit{Preserves:} interference, the Born-rule probability structure, Bell correlations, unitary time evolution, the superposition principle.
+
+\textit{Discards:}
+\begin{enumerate}
+\item The displacement numbers $(a,b,c)$ that determine the time-region potential.
+\item The covering-map structure (source/screen decomposition, covering degree, kernel action).
+\item The quantum-defect law $\delta_l = [ab - l(l+1)]/(2\sqrt{2})$.
+\item The selector hierarchy (blocking, additive, relational, mixed angular-radial).
+\end{enumerate}
+
+Standard QM compensates for these losses by introducing empirical parameters (configuration-interaction coefficients, screening constants) that the RST framework derives from the displacement algebra.
+

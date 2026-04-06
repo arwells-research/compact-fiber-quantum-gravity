@@ -1,0 +1,177 @@
+%===================================================================
+\section{Born Rule and Probability Structure}
+\label{sec:born-rule}
+%===================================================================
+
+The Born rule derivation proceeds through a chain of four lemmas culminating in Theorem~\ref{thm:born-rule}:
+
+\begin{quote}
+Lem.~\ref{lem:linear-expansion} (linear expansion) $\to$ Lem.~\ref{lem:Lp-uniqueness} ($p=2$ uniqueness) $\to$ Lem.~\ref{lem:complexification-forced} (complex amplitudes forced) $\to$ Lem.~\ref{lem:gauge-invariance} (phase gauge) $\to$ Thm.~\ref{thm:born-rule} ($P_i = |c_i|^2$).
+\end{quote}
+
+\subsection{Lemma 5: Linear expansion from bilinear integration}
+
+\begin{lemma}[Linear expansion]
+\label{lem:linear-expansion}
+The coupling between branches in a composite system is computed by a bilinear integral. Therefore the state is a linear combination of branches: $\psi = \sum c_i B_i$.
+\end{lemma}
+
+\begin{proof}
+The coupling matrix element in the F\"orster system is:
+\[
+\bra{e_A g_B}V_{dd}\ket{g_A e_B} = \iint \psi_A^*(r_1)\,\psi_B^*(r_2)\,V(r_1, r_2)\,\psi_A'(r_1)\,\psi_B'(r_2)\,d^3r_1\,d^3r_2.
+\]
+This integral is bilinear in the wavefunctions---linear in each argument. Bilinearity is a property of integration, not an axiom of quantum mechanics.
+
+The chain: bilinear integration $\to$ bilinear matrix elements $\to$ $H$ is a linear operator $\to$ eigenstates are linear combinations $\to$ expansion $\psi = \sum c_i B_i$ is linear $\to$ coefficients $c_i$ define a natural projection $\braket{B_i}{\psi} = c_i$.
+
+The linear expansion is also empirically confirmed: the F\"orster oscillation requires coherent (amplitude) mixing, not probabilistic (weight) mixing. A classical mixture would produce monotonic decay, not the observed oscillation.
+
+\textit{Status: \textbf{T}.}
+\end{proof}
+
+\subsection{Lemma 6: Only $p = 2$ supports continuous dynamics}
+
+\begin{lemma}[$L^p$ uniqueness]
+\label{lem:Lp-uniqueness}
+Among $L^p$-type norms, only $p = 2$ admits continuous norm-preserving linear dynamics.
+\end{lemma}
+
+\begin{proof}
+Given the linear expansion $\psi = \sum c_i B_i$ (Lemma~\ref{lem:linear-expansion}) and the conservation law $\sum |c_i|^p = 1$, the set of linear maps preserving the $L^p$ unit sphere forms a group. For different $p$:
+
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+$p$ & Symmetry group & Continuous dynamics? \\
+\midrule
+1 & Permutations $+$ sign changes & No (finite, no rotations) \\
+\textbf{2} & $\mathbf{O(n)}$ \textbf{rotations} & \textbf{Yes} \\
+$>2$ & Permutations only & No (no continuous subgroup) \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Only $p = 2$ admits continuous rotations matching the observed Rabi oscillation in the F\"orster system. This is the mathematical content of the Pythagorean theorem: $\cos^2\alpha + \sin^2\alpha = 1$ for all $\alpha$.
+
+Numerical verification for a 2D rotation $c_1(t) = \cos(\omega t)$, $c_2(t) = \sin(\omega t)$:
+
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+$p$ & $\min\sum|c_i|^p$ & $\max\sum|c_i|^p$ & Constant? \\
+\midrule
+1.0 & 1.000 & 1.414 & No \\
+\textbf{2.0} & \textbf{1.000} & \textbf{1.000} & \textbf{Yes} \\
+4.0 & 0.500 & 1.000 & No \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textit{Status: \textbf{T}.} The result that the $L^2$ unit sphere is the only one invariant under continuous linear isometries is a theorem of Lie group theory, applied to the branch space derived from Lemma~\ref{lem:linear-expansion}.
+\end{proof}
+
+\begin{corollary}[Inner product]
+\label{cor:inner-product}
+With $p = 2$ established, the $L^2$ norm $\|\psi\|^2 = \sum c_i^2 = 1$ is conserved. The inner product follows by polarization:
+\[
+\braket{\psi}{\phi} = \frac{1}{4}\bigl[\|\psi + \phi\|^2 - \|\psi - \phi\|^2\bigr] = \sum c_i(\psi)\,c_i(\phi).
+\]
+\textit{Status: \textbf{T}.}
+\end{corollary}
+
+\subsection{Lemma 7: Oscillatory dynamics forces complex amplitudes}
+
+\begin{lemma}[Complexification forced by dynamics]
+\label{lem:complexification-forced}
+Real-valued branch weights cannot account for oscillatory dynamics. Complex amplitudes are required for norm-preserving time evolution.
+\end{lemma}
+
+\begin{proof}
+The F\"orster system starts at $t = 0$ with real expansion coefficients: $\ket{\psi(0)} = \cos\theta\,\ket{+} + \sin\theta\,\ket{-}$. Time evolution introduces phases:
+\[
+\ket{\psi(t)} = \cos\theta\, e^{-iE_+ t}\ket{+} + \sin\theta\, e^{-iE_- t}\ket{-}.
+\]
+The phases are physical---they generate the observed oscillation:
+\[
+P(dd, t) = \cos^4\theta + \sin^4\theta + 2\cos^2\theta\sin^2\theta\cos(\Delta E\,t/\hbar).
+\]
+If we tried to keep only real parts of the coefficients, normalization $\sum|c_i|^2 = 1$ would not be preserved at all times. Complex amplitudes are therefore required.
+
+This is CG2 (complexification): the promotion of real selector weights $W_i \geq 0$ to complex amplitudes $c_i \in \mathbb{C}$.
+
+\textit{Status: \textbf{T}.} The argument is a direct computation using the F\"orster dynamics.
+\end{proof}
+
+\subsection{Lemma 8: Phase gauge invariance removes phase dependence}
+
+\begin{lemma}[Gauge invariance]
+\label{lem:gauge-invariance}
+The weight function $f(c)$ depends only on $|c|$, not on the phase of $c$.
+\end{lemma}
+
+\begin{proof}
+Write $c = re^{i\phi}$ in polar form. The weight function is $f(c) = g(r, \phi)$. Multiplying all amplitudes by an overall phase $e^{i\alpha}$ (corresponding to shifting the energy zero, an arbitrary convention) must leave $\sum f(c_i)$ unchanged. Taking the derivative with respect to $\alpha$:
+\[
+\sum_i \frac{\partial g}{\partial\phi}(r_i, \phi_i + \alpha) = 0 \quad \text{for all } \alpha.
+\]
+Since this must hold for all configurations $\{r_i, \phi_i\}$, each term vanishes independently: $\partial g/\partial\phi = 0$ everywhere. Therefore $g$ depends only on $r = |c|$.
+
+\textit{Status: \textbf{T}.}
+\end{proof}
+
+\subsection{Theorem: The Born rule}
+
+\begin{theorem}[Born rule]
+\label{thm:born-rule}
+The unique admissible branch weight is $P_i = |c_i|^2$.
+\end{theorem}
+
+\begin{proof}
+\textit{Step~1.} From Lemma~\ref{lem:Lp-uniqueness}, the pre-complexification weight rule is $W_i = c_i^2$ for real positive $c_i$ (the squared projection, Pythagorean decomposition).
+
+\textit{Step~2.} From Lemma~\ref{lem:complexification-forced}, the dynamics requires promotion to complex amplitudes.
+
+\textit{Step~3.} From Lemma~\ref{lem:gauge-invariance}, $f(c)$ depends only on $|c|$.
+
+\textit{Step~4.} Since $f$ depends only on $|c|$, and for real positive $c$ we have $f(c) = c^2$ from Step~1, therefore $f(c) = |c|^2$ for all complex $c$.
+
+\textit{Step~5.} Parseval normalization: $\sum|c_i|^2$ is preserved under unitary evolution (the definition of unitarity), confirming that the Born rule satisfies normalization at all times.
+
+\textit{Status: \textbf{S/T}.} The conditional derivation (given the three premises) is \textbf{T}. Overall status is \textbf{S} because Premise~1 (the pre-CG2 squared-projection weight rule) depends on the inner product (Corollary~\ref{cor:inner-product}), which depends on the linear branch expansion (Lemma~\ref{lem:linear-expansion}). All dependencies are themselves \textbf{T}; the \textbf{S} reflects only the multi-step conditional structure.
+\end{proof}
+
+\subsection{Second-power uniqueness: three independent routes}
+
+The exponent $p = 2$ is forced by three independent routes, all converging on the same structural fact: (i) conservation $+$ continuity selects the unique $L^2$ norm admitting continuous rotations (Lemma~\ref{lem:Lp-uniqueness}); (ii) the inter-regional relation $r = \rho^2$ requires $p = 2$ for dimensional consistency of the density $|\psi(\sqrt{r})|^p \times |d\rho/dr|$; (iii) numerical F\"orster evolution preserves normalization only at $p = 2$:
+
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+$t$ (ns) & $p = 2$ (Born) & $p = 1$ & $p = 4$ \\
+\midrule
+0 & 1.000 & 1.000 & 1.000 \\
+50 & 1.000 & 1.404 & 0.528 \\
+125 & 1.000 & 1.408 & 0.517 \\
+250 & 1.000 & 1.166 & 0.935 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\noindent The $L^2$ norm is the unique inner-product norm; inner-product norms are the unique norms compatible with continuous rotational dynamics. The convergence of three routes is not coincidental---it is three views of one fact.
+
+\subsection{Gleason-type consistency}
+
+The covering fiber $V_b \cong \mathbb{C}^1$ has complex dimension~1, below the Gleason threshold (dimension $\geq 3$)~\cite{Gleason1957}. The derivation above bypasses this via Parseval and second-power uniqueness. However, the full electric representation space $V_{\mathrm{elec}} = \bigoplus_{b \in \Zmod{4}} V_b \cong \mathbb{C}^4$ has dimension~$4 \geq 3$, so Gleason's theorem applies there and confirms $P = |\braket{v}{\Psi}|^2$ as the unique $\sigma$-additive probability measure.
+
+The two results are complementary: the second-power relation fixes $p = 2$ on dimension~2 (where Gleason is silent); Gleason fixes $p = 2$ on dimension~$\geq 3$ (where the full fiber lives). Neither is redundant.
+
+\subsection{Completeness bridge to continuous observables}
+
+\begin{corollary}[Extension to continuous observables]
+\label{cor:continuous}
+The discrete Born rule $P(n) = |c_n|^2$ extends to continuous position measurements via Parseval's theorem: $\int|\psi(\rho)|^2\,d\rho = \sum_n |c_n|^2 = 1$, so $|\psi(\rho)|^2\,d\rho$ is a probability density. The KS mapping $r = \rho^2$ transforms this to the spatial Born rule. The momentum Born rule follows from the Plancherel theorem.
+
+\textit{Status: \textbf{T}.} The three ingredients beyond Theorem~\ref{thm:born-rule}---completeness, Parseval, Plancherel---are mathematical theorems, not physical postulates.
+\end{corollary}
+

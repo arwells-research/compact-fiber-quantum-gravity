@@ -1,0 +1,127 @@
+%===================================================================
+\section{Bell Correlations and Covering Coherence}
+\label{sec:bell}
+%===================================================================
+
+\subsection{Why Bell belongs here}
+
+Bell's theorem~\cite{Bell1964} and the CHSH inequality~\cite{CHSH1969} are the sharpest tests of any framework that aims to derive quantum structure. This section derives the correlation functions through two lemmas and a theorem.
+
+\subsection{Antisymmetric state selection}
+
+\begin{lemma}[Antisymmetric state from datum neutrality]
+\label{lem:antisymmetry}
+For a photon pair created from a single vibration, P5 (datum neutrality) requires the pair state to be annihilated by the total quarter-turn generator $J_{\mathrm{total}} = J_A \otimes \Id_B + \Id_A \otimes J_B$. The unique such state (up to complex scalar) is the antisymmetric singlet:
+\[
+\ket{\Psi} = \frac{1}{\sqrt{2}}\bigl(\ket{s_1}_A\ket{s_2}_B - \ket{s_2}_A\ket{s_1}_B\bigr).
+\]
+\end{lemma}
+
+\begin{proof}
+\textit{Step~1 (P5 constraint).}
+Postulate P5 states that the shared datum is the neutral condition relative to which all admissible structural invariants vanish. A photon pair from a single vibration can be annihilated (restored to datum) only if every fiber invariant of the pair state vanishes. The quarter-turn generator $J$ (the infinitesimal form of the vibrational cycle, Proposition~\ref{prop:canonical-rep}) is the structural invariant of the covering fiber. For the pair, the relevant generator is:
+\[
+J_{\mathrm{total}} = J_A \otimes \Id_B + \Id_A \otimes J_B,
+\]
+which measures the total vibrational content across both subsystems. Datum neutrality requires $J_{\mathrm{total}}\ket{\Psi} = 0$.
+
+\textit{Step~2 (Uniqueness).}
+The operator $J_{\mathrm{total}}$ acts on $V_A \otimes V_B \cong \mathbb{R}^4$. Using $J\ket{s_1} = \ket{s_2}$ and $J\ket{s_2} = -\ket{s_1}$, we compute $J_{\mathrm{total}}$ on each basis element:
+\begin{align*}
+J_{\mathrm{total}}\ket{s_1 s_1} &= \ket{s_2 s_1} + \ket{s_1 s_2}, \\
+J_{\mathrm{total}}\ket{s_1 s_2} &= \ket{s_2 s_2} - \ket{s_1 s_1}, \\
+J_{\mathrm{total}}\ket{s_2 s_1} &= -\ket{s_1 s_1} + \ket{s_2 s_2}, \\
+J_{\mathrm{total}}\ket{s_2 s_2} &= -\ket{s_1 s_2} - \ket{s_2 s_1}.
+\end{align*}
+Direct computation:
+\[
+J_{\mathrm{total}}\bigl(\ket{s_1 s_2} - \ket{s_2 s_1}\bigr) = \bigl(\ket{s_2 s_2} - \ket{s_1 s_1}\bigr) - \bigl(-\ket{s_1 s_1} + \ket{s_2 s_2}\bigr) = 0.
+\]
+Over $\mathbb{R}$, the null space of $J_{\mathrm{total}}$ is two-dimensional, spanned by $\ket{s_1 s_2} - \ket{s_2 s_1}$ and $J(\ket{s_1 s_2} - \ket{s_2 s_1})$. Under the complex structure (Proposition~\ref{prop:canonical-rep}), these two real vectors are the real and imaginary parts of a single complex vector. The null space over $\mathbb{C}$ is therefore one-dimensional: the antisymmetric state $\ket{\Psi}$, unique up to overall phase.
+
+The three symmetric states $\ket{s_1 s_1}$, $\ket{s_2 s_2}$, and $(\ket{s_1 s_2} + \ket{s_2 s_1})/\sqrt{2}$ are verified to be \textit{not} annihilated by $J_{\mathrm{total}}$.
+
+\textit{Testable predictions.}
+The singlet state makes two experimentally distinguishable predictions:
+\begin{enumerate}
+\item \textit{Correlation form:} $E(\theta_A, \theta_B) = -\cos 2(\theta_A - \theta_B)$.
+\item \textit{Rotational invariance:} $E$ depends only on the angle difference $\theta_A - \theta_B$, not on the individual angles.
+\end{enumerate}
+The symmetric triplet state $(\ket{s_1 s_2} + \ket{s_2 s_1})/\sqrt{2}$ violates rotational invariance: its correlation function depends on the absolute orientation of the measurement axes. Every Bell experiment confirms both the $-\cos 2\theta$ form and the rotational invariance, selecting the singlet over all triplet alternatives.
+
+\textit{Status: \textbf{T}.} Step~1 follows from P5 applied to the quarter-turn generator. Step~2 is a direct computation on $\mathbb{R}^4$. The testable predictions are confirmed experimentally.
+\end{proof}
+
+\subsection{Bell correlation theorem}
+
+\begin{theorem}[Bell correlations]
+\label{thm:bell}
+The photon-polarization correlation function is $E(\theta) = -\cos 2\theta$, and the CHSH value at optimal angles is $|S| = 2\sqrt{2}$, saturating the Tsirelson bound~\cite{Tsirelson1980}.
+\end{theorem}
+
+\begin{proof}
+For photon polarization with measurement basis at angle $\theta$:
+\begin{align*}
+\ket{m_+(\theta)} &= \cos\theta\,\ket{s_1} + \sin\theta\,\ket{s_2}, \\
+\ket{m_-(\theta)} &= -\sin\theta\,\ket{s_1} + \cos\theta\,\ket{s_2}.
+\end{align*}
+Computing the four joint probabilities for settings $\theta_A = 0$, $\theta_B = \theta$:
+\begin{align*}
+P(+,+) &= \tfrac{1}{2}\sin^2\theta, \quad & P(+,-) &= \tfrac{1}{2}\cos^2\theta, \\
+P(-,+) &= \tfrac{1}{2}\cos^2\theta, \quad & P(-,-) &= \tfrac{1}{2}\sin^2\theta.
+\end{align*}
+The correlation: $E(\theta) = \sin^2\theta - \cos^2\theta = -\cos 2\theta$.
+
+At CHSH-optimal angles $(\theta_1, \theta_2, \theta_3, \theta_4) = (0, \pi/4, \pi/8, 3\pi/8)$: $|S| = 2\sqrt{2}$.
+
+\textit{Status: \textbf{T}.} The singlet state is derived from P5 (Lemma~\ref{lem:antisymmetry}). The computation is exact.
+\end{proof}
+
+\subsection{Spin-$\frac{1}{2}$: $E(\theta) = -\cos\theta$}
+
+The magnetic sector supports two-dimensional rotation. As shown by Nehru~\cite{Nehru1997}, the distinction between spin-1 and spin-$\frac{1}{2}$ follows from the dimensionality of the rotation:
+
+\begin{lemma}[Half-angle measurement basis from 2D rotation]
+\label{lem:half-angle}
+One-dimensional rotation (the electric sector) cycles at $2\pi$ radians; the quantum of angular momentum is $\hbar$~(spin-1). Two-dimensional rotation (the magnetic sector) cycles at $4\pi$ steradians; the quantum of angular momentum is $\frac{1}{2}\hbar$~(spin-$\frac{1}{2}$). The measurement basis for spin-$\frac{1}{2}$ particles is therefore at half-angle: $\cos(\theta/2)$, $\sin(\theta/2)$.
+\end{lemma}
+
+\begin{proof}
+The momentum of a rotation is energy divided by rotational speed. For one-dimensional rotation, the speed unit is $2\pi$ radians per unit time, giving the angular momentum quantum $h/(2\pi) = \hbar$ (spin-1, one full cycle at $2\pi$). For two-dimensional rotation, the speed unit is $4\pi$ steradians per unit time (the full solid angle of a sphere), giving the angular momentum quantum $h/(4\pi) = \frac{1}{2}\hbar$ (spin-$\frac{1}{2}$, one full cycle at $4\pi$).
+
+The $4\pi$ cycle means a $2\pi$ rotation returns to the starting state with a sign change, and a second $2\pi$ rotation is needed to restore the original sign. A measurement that projects the 2D rotation onto a spatial axis at angle $\theta$ therefore operates at half the angular rate of the 1D case: the measurement basis vectors are $\cos(\theta/2)$ and $\sin(\theta/2)$ rather than $\cos\theta$ and $\sin\theta$.
+
+\textit{Status: \textbf{T}.} The argument follows from the distinction between 1D and 2D rotational space (P2: two senses per scalar dimension, applied to 1 vs.\ 2 magnetic dimensions). The $4\pi$-steradian interpretation is Nehru's; the half-angle consequence is a direct geometric result.
+\end{proof}
+
+The singlet state (Lemma~\ref{lem:antisymmetry}) with the half-angle basis gives:
+\[
+P(\pm,\pm) = \tfrac{1}{2}\sin^2(\theta/2), \quad P(\pm,\mp) = \tfrac{1}{2}\cos^2(\theta/2), \quad E(\theta) = -\cos\theta, \quad |S| = 2\sqrt{2}.
+\]
+\textit{Status: \textbf{T}.} The singlet is derived from P5 (Lemma~\ref{lem:antisymmetry}), the half-angle basis from the 2D rotation cycle (Lemma~\ref{lem:half-angle}), and the computation is exact.
+
+\subsection{Tsirelson bound from covering degree}
+
+\begin{proposition}[Tsirelson bound]
+\label{prop:tsirelson}
+The covering-coherent state doubles the classical-mixture correlation amplitude. The amplification factor is $d = 2$ (covering degree).
+\end{proposition}
+
+\textit{Classical mixture:} If the sheet assignment is a classical hidden variable $\lambda \in [0,\pi)$:
+\[
+E_{\mathrm{mix}}(\theta) = -\tfrac{1}{2}\cos(2\theta), \qquad |S_{\mathrm{mix}}| = \sqrt{2} \leq 2.
+\]
+
+\textit{Covering-coherent state:} The coherent amplitude sum over both sheets produces $E(\theta) = -\cos(2\theta)$, doubling the amplitude. At CHSH-optimal angles: $|S| = 2\sqrt{2}$.
+
+The value $d = 2$ follows from P4 (one vibrational dimension with two phases), the minimal nontrivial covering. \textit{Status: \textbf{S}, conditional on Theorem~\ref{thm:bell}.}
+
+\subsection{What is and is not being claimed}
+
+\begin{itemize}
+\item This is \textit{not} a local hidden-variable model. The covering fiber is not a classical hidden variable.
+\item This is \textit{not} a denial of standard quantum predictions. The correlation functions are identical to standard QM.
+\item This \textit{is} a structural derivation of the admissibility bound from the postulates. The singlet state is uniquely selected by P5 (datum neutrality) via $J_{\mathrm{total}} = 0$ (Lemma~\ref{lem:antisymmetry}). The Tsirelson value $2\sqrt{2}$ arises from the covering degree $d = 2$, which is derived from the postulates.
+\item The derivation makes two testable predictions beyond the standard Bell test: (a) the singlet form $E = -\cos 2(\theta_A - \theta_B)$, and (b) rotational invariance (dependence on angle \textit{difference} only). The symmetric triplet alternative violates (b). Both predictions are confirmed experimentally.
+\end{itemize}
+

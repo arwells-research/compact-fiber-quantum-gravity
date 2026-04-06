@@ -1,0 +1,162 @@
+%===================================================================
+\section{Wave--Particle, Measurement, and Preferred Basis}
+\label{sec:measurement}
+%===================================================================
+
+\subsection{Dissolution of wave--particle duality}
+
+Wave--particle duality dissolves: the wave and the particle are not two entities but two descriptions of one scalar-motion entity, viewed from reciprocal reference frames (\S\ref{sec:time-region}). \textit{Status: \textbf{T}.}
+
+\subsection{Why collapse is projection, not dynamical rupture}
+
+Unitarity governs the temporal frame; cross-frame projection governs the frame crossing. These are distinct operations on distinct domains. No dynamical law changes at measurement. The cross-frame projection is non-invertible (the kernel is lost), stochastic (Born rule), and not dynamical (structural relationship, not time evolution). \textit{Status: \textbf{S}, conditional on Theorem~\ref{thm:cross-frame}.}
+
+\subsection{Preferred basis from detector coupling}
+
+\begin{proposition}[Preferred basis]
+\label{prop:preferred-basis}
+The detector-system coupling has the form
+\[
+V_{SD} = \sum_i g_i \proj{i} \otimes T_i,
+\]
+where $\proj{i}$ projects onto system branch $i$, $g_i$ is the coupling strength, and $T_i$ is the detector transition triggered by branch $i$. This coupling is diagonal in the system branch basis. After coupling and decoherence ($\braket{D_i}{D_j} \to 0$ for $i \neq j$), the reduced system density matrix is:
+\[
+\rho_S = \sum |c_i|^2 \proj{i}.
+\]
+In any other basis, $\rho_S$ has off-diagonal elements. The preferred basis is determined by the physics of the coupling, not by the observer's choice.
+\end{proposition}
+
+\begin{proof}
+After coupling, the joint state is $\ket{\Psi} = \sum c_i \ket{i} \otimes \ket{D_i}$ where $\ket{D_i} = T_i\ket{D_0}$. Tracing over the detector:
+\[
+\rho_S = \tr_D(\proj{\Psi}) = \sum_{i,j} c_i c_j^* \braket{D_j}{D_i} \proj{i}\bra{j}.
+\]
+After decoherence ($\braket{D_j}{D_i} \to \delta_{ij}$), this reduces to $\rho_S = \sum |c_i|^2 \proj{i}$.
+
+\textit{Status: \textbf{T}.}
+\end{proof}
+
+This coupling law follows the same gate/weight/scale structure as all previous selector laws:
+
+\begin{center}
+\begin{tabular}{llll}
+\toprule
+\textbf{Stage} & \textbf{Gate} & \textbf{Weight} & \textbf{Scale} \\
+\midrule
+3A (blocking) & $\Theta(\Delta\sigma = +1)$ & $|\Delta C|$ & $\sigma = 1/d$ \\
+3E (F\"orster) & $\kappa(\Omega)$ & $\mu_1\mu_2/\delta$ & $R^{-3}$ \\
+Measurement & $\proj{i}$ & $g_i$ & $T_i$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Three ingredients produce stable branch basins: (a) diagonal coupling (no branch mixing), (b) macroscopic amplification ($\braket{D_i}{D_j} \approx 0$), (c) thermodynamic irreversibility. None requires a measurement axiom.
+
+\subsection{The three levels of the measurement question}
+
+\begin{center}
+\begin{tabular}{llp{7cm}}
+\toprule
+\textbf{Level} & \textbf{Question} & \textbf{Status} \\
+\midrule
+A & Why definite values? & \textbf{T}: decoherence (CG2 breakdown) produces diagonal $\rho$. \\
+B & Why $|c|^2$ probabilities? & \textbf{T}: Born rule from Lem.~\ref{lem:Lp-uniqueness}--\ref{lem:gauge-invariance}, Thm.~\ref{thm:born-rule}. \\
+C & Why THIS outcome? & \textbf{S/I}: structurally dissolved (see below). \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Structural dissolution of single-outcome selection}
+\label{sec:dissolution}
+
+The measurement problem in standard QM arises from four premises:
+\begin{enumerate}[label=(\alph*)]
+\item The state space (Hilbert space) is the entire ontology.
+\item The state is in a superposition before measurement.
+\item Measurement produces a definite single outcome.
+\item No mechanism within~(a) explains the transition (b)$\to$(c).
+\end{enumerate}
+
+In the RST framework, premise~(a) fails. The ontologically primitive state space is the \textit{fiber}, not Hilbert space. Hilbert space is an effective projection of the fiber after CG1--CG3 (\S\ref{sec:coarse-grainings}), and the projection discards information:
+
+\begin{enumerate}[label=(\alph*$'$)]
+\item The state space is the fiber $V_b$, which carries more structure than the Hilbert-space projection retains.
+\item The fiber state is definite at all times. The superposition is the spatial-frame \textit{description} of the fiber state, not the fiber state itself. Superposition is a property of the projection, not of the ontology.
+\item The cross-frame projection through $\pi$ (Theorem~\ref{thm:cross-frame}) maps the fiber state to a spatial outcome.
+\item The projection is a well-defined structural operation. Its stochasticity is a consequence of discarding the kernel component of the fiber state, which is structurally inaccessible from the spatial frame.
+\end{enumerate}
+
+The dissolution is precise: the covering map $\pi: \Zmod{8} \to \Zmod{4}$ has kernel $\ker(\pi) = \{0, 4\}$. A state in the fiber has a \textit{base component} (what $\pi$ preserves, mapping to the spatial outcome) and a \textit{kernel component} (what $\pi$ destroys). The spatial observer sees only the base component. The apparent randomness of the outcome is not ontological indeterminacy but \textit{projective information loss}: the kernel information that would determine the outcome is carried by the fiber but is structurally inaccessible from the spatial reference frame.
+
+\begin{proposition}[Projective origin of apparent randomness]
+\label{prop:projective-randomness}
+Let $\ket{\psi} \in V_b$ be a definite fiber state, and let $P_\theta$ be the cross-frame projection (Theorem~\ref{thm:cross-frame}). The outcome probability $p(\theta) = |\braket{m_\theta}{\psi}|^2$ is fully determined by the fiber state $\ket{\psi}$ and the measurement setting $\theta$. The spatial observer, who has access only to the projected (base) component of the fiber, sees a probability distribution rather than a definite outcome because the kernel component that would resolve the ambiguity is not accessible through any spatial measurement.
+\end{proposition}
+
+\begin{proof}
+The cross-frame projection through $\pi$ discards the kernel component $\ker(\pi) = \{0, 4\}$ while preserving the base component (Theorem~\ref{thm:cross-frame}). The fiber state $\ket{\psi}$ is definite; the spatial observer sees only the base projection, yielding Born probability $|\braket{m_\theta}{\psi}|^2$ that is kernel-insensitive ($|\braket{m_\theta}{-\psi}|^2 = |\braket{m_\theta}{\psi}|^2$) because $\Omega = -\Id$ on $V_b$ (Proposition~\ref{prop:canonical-rep}). The Born rule $p(\theta) = |\braket{m_\theta}{\psi}|^2$ is the squared modulus precisely because it must be insensitive to the kernel phase.
+
+\textit{Status: \textbf{S/I}.} The structural argument (projection discards kernel, Born rule is kernel-insensitive) is theorem-grade. The interpretive identification (the fiber state is ontologically definite, the randomness is projective) is \textbf{I}.
+\end{proof}
+
+\begin{remark}[Comparison with other interpretations]
+The RST dissolution differs from all standard interpretations:
+\begin{center}
+\begin{tabular}{lp{9cm}}
+\toprule
+\textbf{Interpretation} & \textbf{Position on single-outcome selection} \\
+\midrule
+Copenhagen & Measurement axiom (postulated, not derived) \\
+Many-worlds & Both outcomes occur; single outcomes are apparent \\
+Bohmian & Spatial hidden variable (particle position) determines outcome \\
+QBism & Probabilities are subjective; no fact of the matter \\
+\textbf{RST (this paper)} & Fiber state is definite; randomness is projective information loss through $\pi$; kernel component is structurally inaccessible from spatial frame \\
+\bottomrule
+\end{tabular}
+\end{center}
+The RST position is closest to Bohmian mechanics in that the underlying state is definite, but differs in that the hidden information is \textit{temporal} (fiber/kernel component) rather than \textit{spatial} (particle position). This distinction matters for Bell compatibility: the fiber variables are non-spatial and do not enter Bell's locality assumption.
+\end{remark}
+
+\begin{remark}[Bell compatibility]
+This dissolution does not constitute a local hidden-variable model. Bell's theorem~\cite{Bell1964} rules out models where a shared classical variable $\lambda$ produces factorizable correlations $P(a,b) = \int P(a|\theta_A,\lambda)\,P(b|\theta_B,\lambda)\,d\lambda$. In the present framework, the shared fiber state $\ket{\Psi}$ (the singlet, Lemma~\ref{lem:antisymmetry}) is entangled---its correlations are non-factorizable by construction. The fiber state is not a classical hidden variable; it is the ontologically primitive quantum state viewed from the fiber rather than from Hilbert space. The framework is spatially local (each projection acts at one detector) and temporally non-separable (the entangled pair shares a common fiber position from pair creation). This is not spatial nonlocality; it is temporal adjacency in the time region, which has no spatial separation.
+\end{remark}
+
+\begin{remark}[What remains]
+The dissolution explains \textit{why} single outcomes occur (the fiber state is definite) and \textit{why} they appear random from the spatial frame (kernel information loss through $\pi$). It does not predict \textit{which} outcome occurs in a specific run. Predicting individual outcomes would require solving the time-region dynamics for the kernel component, which is a question about the completeness of the time-region mechanics---not about the measurement process itself. The residual question is whether the time-region dynamics is deterministic or fundamentally stochastic at the fiber level. The postulates do not resolve this; it is identified as a question for the research program, not as a defect of the measurement analysis.
+\end{remark}
+
+\subsection{Decoherence as CG2 breakdown}
+\label{sec:decoherence}
+
+Decoherence is the process by which the environment becomes correlated with the system's branch choice, destroying the phase relationship. The quantitative criterion is $\eta = T_2 / T_{\mathrm{osc}}$, where $T_2$ is the decoherence time and $T_{\mathrm{osc}}$ the oscillation period:
+
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+$\eta$ & Regime & Description \\
+\midrule
+$\eta \gg 1$ & CG2 valid (quantum) & Coherent oscillation, Born rule, entanglement \\
+$\eta \sim 1$ & CG2 marginal & Damped oscillation, partial coherence \\
+$\eta \ll 1$ & CG2 broken (classical) & No oscillation, selector weights only \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For the Ravets et al.\ F\"orster experiment: $T_{\mathrm{osc}} \approx 170$~ns, $T_2 \approx 3\;\mu$s, giving $\eta \approx 17$---CG2 well satisfied.
+
+The density matrix transitions:
+\[
+\rho = \begin{pmatrix} |c_1|^2 & c_1 c_2^* \\ c_2 c_1^* & |c_2|^2 \end{pmatrix}
+\;\xrightarrow{\;t \gg T_2\;}
+\rho = \begin{pmatrix} W_1 & 0 \\ 0 & W_2 \end{pmatrix}.
+\]
+Decoherence is the return from Level~3 to Level~1. \textit{Status: \textbf{T} for the mechanism; \textbf{I} for the identification with CG2 breakdown.}
+
+\begin{remark}[FRET as the classical limit]
+FRET is the $\eta \ll 1$ limit: Rabi oscillations ($P = \sin^2(Vt)$, $V \propto R^{-3}$) become monotonic transfer ($P = V^2 t/\Gamma$, $k \propto R^{-6}$). The $R^{-6}$ FRET scaling is the classical shadow of the $R^{-3}$ coupling, via Fermi's golden rule.
+\end{remark}
+
+\subsection{What remains effective rather than derived}
+
+The measurement-conditioned weight update ($W_j \to \delta_{ij}$ on observing outcome $i$) is Bayesian conditioning---interpretation-neutral, the same in classical and quantum probability. The boundary between derived (everything operational) and underdetermined (single-outcome selection) is the boundary between operational physics and interpretive metaphysics.
+

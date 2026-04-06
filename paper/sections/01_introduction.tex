@@ -1,0 +1,135 @@
+%===================================================================
+\section{Introduction}
+\label{sec:intro}
+%===================================================================
+
+\subsection{Aim}
+
+This paper demonstrates that effective quantum structure---the apparatus of Hilbert space, complex amplitudes, the Born rule, unitary evolution, superposition, entanglement, Bell correlations, and the resolution of the measurement problem---emerges as a representational layer on the compact fiber established in Paper~I~\cite{Wells2026a}, rather than as primitive ontology.
+
+The guiding principle is:
+
+\begin{quote}
+\textit{Paper I proves the compact local carrier. Paper II derives atomic structure from it. The present paper shows how effective quantum formalism and effective gravitational structure emerge as representational layers on that carrier.}
+\end{quote}
+
+\noindent All derivations in this paper rest on the five postulates and the fiber derived in Paper~I; we import only the structures listed in \S\ref{sec:imports}.
+
+\subsection{Why the representational program is separate from the atomic paper}
+
+The original unsplit manuscript contained both local atomic structure (spectroscopic thresholds, screening quantities, multiplet ratios) and effective quantum representation (Hilbert space, Born rule, Bell correlations) in a single document. These are conceptually distinct:
+
+The \textbf{atomic paper} (Paper~II~\cite{Wells2026b}) treats the local material organization of the periodic table: how the compact fiber's displacement algebra produces spectroscopic energy levels, screening quantities, and multiplet structure.
+
+The \textbf{present paper} treats the representational lift: how the compact fiber and cross-frame projection induce the formal apparatus of quantum mechanics as an effective description. Its content is the derivation of QM's axioms from the fiber geometry.
+
+Both rest on the compact fiber from Paper~I, but they address different questions and their derivation chains are largely independent.
+
+\subsection{What this paper does and does not do}
+
+This paper derives effective quantum structure from the compact carrier and three physical inputs (bilinear integration, conservation of total weight, continuity of dynamics). It does not take Hilbert space, the Born rule, or wave-function collapse as primitive. It does not derive atomic screening tables, the restoration-depth law, or detailed spectroscopic benchmarks---those belong to Paper~II.
+
+\subsection{Dependency on Papers~I and~II}
+
+From Paper~I we import:
+\begin{itemize}
+\item The compact fiber $F \cong \Zmod{4} \times \Zmod{4} \times \Zmod{8}$ with $|F| = 128$.
+\item The degree-2 covering map $\pi: \Zmod{8} \to \Zmod{4}$.
+\item Sector capacities $N_m = 4$ (magnetic), $N_e = 8$ (electric).
+\item The translation-invariant transport metric ($1/N$ per step).
+\item Regime qualification: stable local material closure.
+\end{itemize}
+
+From Paper~II we import:
+\begin{itemize}
+\item Time-region mechanics: the second-power relation $r = \rho^2$, the harmonic potential, and the Kustaanheimo--Stiefel bridge.
+\item The displacement triple $(a,b,c)$ as fiber coordinate.
+\item The Class~I/II quantity distinction ($n_{\mathrm{eff}}$ projection-invariant, $Z_{\mathrm{eff}}$ projection-dependent).
+\item The covering-modulation rule (covering acts only on fiber-read quantities).
+\item The five projection families as empirical validation of the carrier architecture.
+\end{itemize}
+
+\subsection{Derivation status and proof obligations}
+\label{sec:status-ledger}
+
+This paper mixes several epistemic levels. To prevent misidentification of effective structures as primitive ones, and to make the proof burden visible, every major claim is assigned one of five status labels:
+
+\begin{description}[style=nextline,leftmargin=2cm]
+\item[\textbf{T} — Theorem-grade] Complete chain from imported structure plus stated inputs. No gaps.
+\item[\textbf{S} — Structural consequence] Follows under explicitly named assumptions, each of which is identified.
+\item[\textbf{I} — Interpretive identification] Maps a derived structure onto a known physical concept. The mapping is motivated and consistent but does not constitute a derivation.
+\item[\textbf{E} — Empirical anchor] A regime in which the derived structure is quantitatively tested. Does not prove the abstract claim; validates that the conditions for the claim are met in a specific physical system.
+\item[\textbf{O} — Open formalization task] Identified gap. The claim is physically motivated but not yet proved as a separate proposition.
+\end{description}
+
+\noindent The headline claims of this paper:
+
+\begin{center}
+\begin{tabular}{lcp{7cm}}
+\toprule
+\textbf{Claim} & \textbf{Status} & \textbf{Depends on} \\
+\midrule
+Covering fiber is 2D real vector space & \textbf{T} & Paper~I fiber $+$ Prop.~\ref{prop:canonical-rep} \\
+Complexification via quarter-turn $J$ & \textbf{T} & P2, P4, uniqueness of $J$ (Prop.~\ref{prop:canonical-rep}) \\
+Inner product from $L^2$ uniqueness & \textbf{T} & Bilinearity $+$ conservation $+$ continuity (Lem.~\ref{lem:Lp-uniqueness}) \\
+Cross-frame projection is rank-1 linear & \textbf{T} & $\pi$-channel uniqueness (Lem.~\ref{lem:no-other-map}) $+$ displacement additivity (Lem.~\ref{lem:factor-through}) \\
+Born rule $P = |c|^2$ & \textbf{S/T} & Projection linearity $+$ phase gauge (Thm.~\ref{thm:born-rule}) \\
+Preferred basis = coupling eigenbasis & \textbf{T} & Diagonal coupling $+$ decoherence (Prop.~\ref{prop:preferred-basis}) \\
+Bell $E(\theta) = -\cos 2\theta$ (photon) & \textbf{T} & Datum neutrality $\to$ singlet (Lem.~\ref{lem:antisymmetry}) $+$ projection (Thm.~\ref{thm:cross-frame}) \\
+Tsirelson bound from degree 2 & \textbf{S} & Bell result $+$ covering degree \\
+Pauli exclusion & \textbf{T} & Kernel action (Lem.~\ref{lem:no-other-map}) $+$ rotational rep (Prop.~\ref{prop:canonical-rep}) \\
+F\"orster $C_3$ and $R^{-3}$ scaling & \textbf{E} & Composite selector decomposition \\
+\addlinespace[6pt]
+\multicolumn{3}{l}{\textit{Gravitational program}} \\
+\addlinespace[2pt]
+Equivalence principle & \textbf{T} & Identity via displacement content (Prop.~\ref{prop:equivalence}) \\
+PPN $\beta = 1$ & \textbf{T} & Reciprocal partition of gravitational potential (\S\ref{sec:ppn}) \\
+PPN $\gamma = 1$ (1st order) & \textbf{S} & Reciprocal postulate on spatial metric \\
+Four classical tests & \textbf{T} & Coordinate-time mechanism $+$ $\beta = \gamma = 1$ \\
+Second-order redshift ($+x^2/2$ vs.\ GR $-x^2/2$) & \textbf{E} & Reciprocal partition; testable at neutron stars \\
+Polarization-dependent deflection & \textbf{E} & Interaction cross-section; testable by VLBI \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\noindent In the previous draft, two claims marked \textbf{S} depended on items with status \textbf{O}: the cross-frame factorization and the antisymmetric state selection. Both have now been upgraded:
+\begin{enumerate}
+\item The cross-frame factorization (Lemma~\ref{lem:factor-through}) is promoted to \textbf{T} by recognizing that displacement additivity is a consequence of the postulates, not a modeling choice. The additive structure is testable: the quantum-defect law is additive in the displacement product and works across 95 atom-observable pairs.
+\item The antisymmetric state selection (Lemma~\ref{lem:antisymmetry}) is promoted to \textbf{T} by deriving it from P5 (datum neutrality)\footnote{P5 (datum neutrality): ``The shared datum is the neutral condition relative to which all admissible structural invariants vanish. Restoration to datum requires annihilation of every invariant the closure structure preserves.''} via the total quarter-turn generator $J_{\mathrm{total}}$. The singlet is the unique state annihilated by $J_{\mathrm{total}}$. This is testable: the singlet predicts rotational invariance of correlations, which the triplet violates; experiments confirm rotational invariance.
+\end{enumerate}
+The remaining \textbf{O} item is single-outcome selection (the measurement problem), which is open in all formulations of QM.
+
+\subsection{Canonical structure vs.\ canonical representation}
+\label{sec:canonical-vs-rep}
+
+Because this paper is vulnerable to the charge that it reconstructs QM using QM-shaped tools, we distinguish sharply between two things throughout:
+
+\begin{enumerate}
+\item \textbf{What is forced by the compact fiber} (canonical structure): the two-sheet covering, the kernel action $\Omega$, the cyclic vibrational phase, the covering degree $d = 2$.
+\item \textbf{What is a faithful representation of that structure in familiar mathematics} (canonical representation): the real 2D rotational model $V_b \cong \mathbb{R}^2$, complex amplitudes $\mathbb{C}^1$, the Hilbert-space completion after CG1--CG3.
+\end{enumerate}
+
+The complex numbers, the inner product, and the Hilbert-space language are not smuggled in. They are the most economical algebraic representation of structures that the fiber forces. \S\ref{sec:no-import} provides a line-by-line audit of what is imported from mathematics versus what is derived from the postulates.
+
+\subsection{No-import audit}
+\label{sec:no-import}
+
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+\textbf{Structure} & \textbf{Imported?} & \textbf{Justification} \\
+\midrule
+2D real fiber space $V_b$ & No & Faithful rep.\ of degree-2 covering (Prop.~\ref{prop:canonical-rep}) \\
+Complex numbers on $V_b$ & No & Quarter-turn $J$ on the fiber (Prop.~\ref{prop:canonical-rep}) \\
+Inner product on $V_b$ & No & Bilinearity $+$ conservation $+$ continuity (Lem.~\ref{lem:Lp-uniqueness}) \\
+Riesz representation & Math thm & Applied \textit{after} inner product established \\
+Gleason's theorem & Math thm & Consistency confirmation only, not used in derivation \\
+Parseval/Plancherel & Math thms & Extend already-derived $L^2$ rule to continuous observables \\
+Hurwitz's theorem & Math thm & Consistency check on $\mathbb{C}$ uniqueness at dim 2 \\
+Tensor product $\otimes$ & Math construction & Applied \textit{after} CG3 justified by spatial independence \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The mathematical theorems (Riesz, Gleason, Parseval, Plancherel, Hurwitz) are tools applied to structures that have already been derived from the postulates. They do not smuggle in quantum mechanics. The derivation would still hold if these theorems were proved inline; they are cited for economy, not as hidden physical assumptions.
+

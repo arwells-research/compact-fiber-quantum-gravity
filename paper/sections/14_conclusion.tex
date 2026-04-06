@@ -1,0 +1,85 @@
+%===================================================================
+\section{Conclusion}
+\label{sec:conclusion}
+%===================================================================
+
+The main result is:
+
+\begin{quote}
+\textit{Effective quantum formalism is induced by the compact fiber and cross-frame projection. Under stated assumptions (identified in the derivation-status ledger, \S\ref{sec:status-ledger}), Hilbert space, the Born rule, complex amplitudes, superposition, entanglement, Bell correlations, the measurement-problem resolution, and preferred-basis selection emerge as representational consequences of the compact stable local carrier.}
+\end{quote}
+
+The derivation chains, with status labels:
+
+\medskip
+\noindent\textit{Quantum program} (covering-map projection $\pi: \Zmod{8} \to \Zmod{4}$):
+
+\begin{quote}
+\noindent
+\textsc{Selector geometry} (bundle, branches, carrier) \\
+$\;+\;$ bilinear integration $+$ conservation $+$ continuity \\
+$\;\;\downarrow$ \\
+\textsc{Linear expansion} $\psi = \sum c_i B_i$ \hfill [\textbf{T}, Lem.~\ref{lem:linear-expansion}] \\
+$\;\;\downarrow$ \\
+\textsc{$L^2$ norm} $\sum c_i^2 = 1$ \hfill [\textbf{T}, Lem.~\ref{lem:Lp-uniqueness}] \\
+$\;\;\downarrow$ \\
+\textsc{Inner product} $\braket{i}{\psi} = c_i$ \hfill [\textbf{T}, Cor.~\ref{cor:inner-product}] \\
+$\;\;\downarrow$ \\
+\textsc{Weight rule} $W_i = c_i^2$ \hfill [\textbf{T}] \\
+$\;\;\downarrow$ \\
+\textsc{CG2: Complexification} \hfill [\textbf{T}, Lem.~\ref{lem:complexification-forced}] \\
+$\;+\;$ phase gauge invariance \hfill [\textbf{T}, Lem.~\ref{lem:gauge-invariance}] \\
+$\;\;\downarrow$ \\
+\textsc{Born rule} $P_i = |c_i|^2$ \hfill [\textbf{S/T}, Thm.~\ref{thm:born-rule}] \\
+$\;\;\downarrow$ \\
+\textsc{CG3: Tensor product} \hfill [\textbf{S}] \\
+$\;\;\downarrow$ \\
+\textsc{Entanglement} ($\theta > 0$) \hfill [\textbf{S}] \\
+$\;\;\downarrow$ \\
+\textsc{Decoherence} ($\eta < 1$) \hfill [\textbf{T}] \\
+$\;\;\downarrow$ \\
+\textsc{Classical selector weights} \hfill [\textbf{T}]
+\end{quote}
+
+\noindent\textit{Gravitational program} (coordinate-time projection $3{+}3 \to 3{+}1$):
+
+\begin{quote}
+\noindent
+\textsc{Coordinate-time mechanism} ($3{+}3 \to 3{+}1$ projection) \\
+$\;+\;$ reciprocal postulate (space--time symmetry) \\
+$\;\;\downarrow$ \\
+\textsc{Equivalence principle} \hfill [\textbf{T}, Prop.~\ref{prop:equivalence}] \\
+$\;\;\downarrow$ \\
+\textsc{Reciprocal partition} $d\tau/dt = (1-u)/(1+u)$ \hfill [\textbf{T}, Eq.~\ref{eq:rst-clock}] \\
+$\;\;\downarrow$ \\
+\textsc{PPN} $\beta = 1$, $\gamma = 1$ \hfill [\textbf{T}/\textbf{S}, \S\ref{sec:ppn}] \\
+$\;\;\downarrow$ \\
+\textsc{Four classical tests} (precession, deflection, redshift, Shapiro) \hfill [\textbf{T}] \\
+$\;\;\downarrow$ \\
+\textsc{Second-order predictions} (redshift sign, polarization) \hfill [\textbf{E}]
+\end{quote}
+
+\noindent The status labels reflect the current state of the derivation program. The two items that were status \textbf{O} in the previous draft---cross-frame factorization and antisymmetric state selection---have been upgraded to \textbf{T} by deriving displacement additivity from the postulates and the singlet state from P5 via $J_{\mathrm{total}} = 0$. Both upgrades produce testable predictions confirmed by experiment. All quantum claims are now \textbf{T} except the single interpretive dissolution step (Proposition~\ref{prop:projective-randomness}); gravitational claims are \textbf{T} through first order, with two second-order predictions at status \textbf{E} (testable, not yet tested).
+
+\subsection{Proof-status summary}
+
+\begin{center}
+\begin{tabular}{lcp{7cm}}
+\toprule
+\textbf{Claim} & \textbf{Status} & \textbf{Depends on} \\
+\midrule
+Complexification & \textbf{T} & Covering fiber $+$ quarter-turn uniqueness (Prop.~\ref{prop:canonical-rep}) \\
+Inner product & \textbf{T} & Bilinearity $+$ conservation $+$ continuity (Lem.~\ref{lem:Lp-uniqueness}) \\
+Born rule & \textbf{S/T} & $L^2$ uniqueness $+$ phase gauge $+$ pre-CG2 weight \\
+Projection/collapse & \textbf{T} & Displacement additivity (Lem.~\ref{lem:factor-through}) $+$ $\pi$-uniqueness \\
+Preferred basis & \textbf{T} & Detector coupling diagonalization (Prop.~\ref{prop:preferred-basis}) \\
+Bell correlations & \textbf{T} & P5 datum neutrality $\to$ singlet (Lem.~\ref{lem:antisymmetry}) \\
+Pauli exclusion & \textbf{T} & Kernel action (Lem.~\ref{lem:no-other-map}) $+$ rotational rep \\
+Equivalence principle & \textbf{T} & Identity via displacement content (Prop.~\ref{prop:equivalence}) \\
+PPN $\beta = \gamma = 1$ & \textbf{T}/\textbf{S} & Reciprocal partition (\S\ref{sec:ppn}); $\beta$: \textbf{T}, $\gamma$ (1st order): \textbf{S} \\
+Shapiro delay & \textbf{T} & $\gamma = 1$ \\
+GW speed $= c$ & \textbf{S} & Progression speed (P5) \\
+\bottomrule
+\end{tabular}
+\end{center}
+

@@ -1,0 +1,62 @@
+%===================================================================
+\section{Quantitative Anchor: The F\"orster Test}
+\label{sec:forster}
+%===================================================================
+
+The F\"orster experiment is useful as a regime in which all three coarse-grainings are simultaneously valid, and therefore the effective Hilbert representation should apply quantitatively. It does not prove the abstract claims of the paper; it validates that the conditions for those claims are met in a specific physical system.
+
+\subsection{The experimental system}
+
+Ravets et al.~\cite{Ravets2014} observed coherent dipole-dipole oscillations between two $^{87}$Rb atoms at the Stark-tuned F\"orster resonance:
+\[
+\ket{dd} = \ket{59D_{3/2}, 59D_{3/2}} \to \ket{pf} = \ket{61P_{1/2}, 57F_{5/2}}.
+\]
+At resonance, $V = C_3/R^3$ with measured $C_3 = 2.1 \pm 0.1\;\mathrm{GHz}\cdot\mu\mathrm{m}^3$.
+
+\subsection{The composite selector law}
+
+The composite branches are:
+\begin{align*}
+\ket{+} &= \cos\theta\,\ket{e_A g_B} + \sin\theta\,\ket{g_A e_B}, \\
+\ket{-} &= -\sin\theta\,\ket{e_A g_B} + \cos\theta\,\ket{g_A e_B},
+\end{align*}
+where $\tan(2\theta) = V/\delta$ and $\delta$ is the energy detuning. The mixing angle decomposes as:
+\[
+\tan(2\theta) = \underbrace{\kappa(\Omega)}_{\text{gate}} \times \underbrace{\mu_A\mu_B/\delta}_{\text{weight}} \times \underbrace{R^{-3}}_{\text{scale}}.
+\]
+
+Entanglement is the maximally non-factorizable limit ($\theta = \pi/4$, exact resonance $\delta = 0$).
+
+\subsection{Regime validation}
+
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+\textbf{CG} & \textbf{Condition} & \textbf{Status} \\
+\midrule
+CG1 & Pair states well-separated & $\checkmark$ (isolated Stark channel) \\
+CG2 & Coherent evolution & $\checkmark$ ($\eta \approx 17$) \\
+CG3 & No electron overlap & $\checkmark$ ($R = 9$--$15\;\mu\mathrm{m} \gg 0.2\;\mu\mathrm{m}$) \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textit{Status: \textbf{E}.} This is regime validation, not proof. The experiment confirms that the three coarse-grainings are simultaneously satisfied and the Hilbert representation applies quantitatively.
+
+\subsection{The $R^{-3}$ scaling}
+
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+$R$ ($\mu$m) & $f_{\mathrm{obs}}$ (MHz) & $f_{\mathrm{pred}}$ (MHz) & Ratio \\
+\midrule
+9 & $\sim$3.0 & 2.9 & 0.96 \\
+11 & $\sim$1.5 & 1.6 & 1.05 \\
+13 & $\sim$1.0 & 1.0 & 0.96 \\
+15 & $\sim$0.6 & 0.6 & 1.04 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Predictions agree with measurements to within $\sim$5\% distance calibration uncertainty.
+

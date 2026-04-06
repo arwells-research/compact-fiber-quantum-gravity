@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the corresponding Zenodo record."
+title: "Effective Quantum and Gravitational Structure from the Compact Fiber"
+authors:
+  - family-names: Wells
+    given-names: A. R.
+    orcid: "https://orcid.org/0009-0003-1053-9421"
+    affiliation: "Dual-Frame Research Group"
+version: "1.0.0"
+date-released: 2026-04-05
+license: CC-BY-4.0
+repository-code: "https://github.com/arwells-research/compact-fiber-qm-gravity"
+abstract: >-
+  This repository contains the LaTeX source for the paper
+  "Effective Quantum and Gravitational Structure from the Compact Fiber:
+  Cross-Frame Projection, Hilbert Representation, Born Rule, and
+  Coordinate-Time Metric".
+keywords:
+  - compact fiber
+  - cross-frame projection
+  - Hilbert representation
+  - Born rule
+  - Bell correlations
+  - coordinate-time metric
+  - effective gravitation
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Wells
+      given-names: A. R.
+      orcid: "https://orcid.org/0009-0003-1053-9421"
+      affiliation: "Dual-Frame Research Group"
+  title: "Effective Quantum and Gravitational Structure from the Compact Fiber: Cross-Frame Projection, Hilbert Representation, Born Rule, and Coordinate-Time Metric"
+  year: 2026
+  publisher: Zenodo
+  doi: 10.5281/zenodo.19434653

@@ -1,0 +1,73 @@
+%===================================================================
+\section{The Covering Fiber as a Real Vector Space}
+\label{sec:vector-space}
+%===================================================================
+
+This section establishes the vector-space structure of the covering fiber through a chain of three results (Definition~\ref{def:covering-fiber}, Proposition~\ref{prop:canonical-rep}, and the Hurwitz consistency check), each with explicit premises and proof.
+
+\subsection{Covering fiber at a base point}
+
+\begin{definition}[Covering fiber]
+\label{def:covering-fiber}
+At each base point $b \in \Zmod{4}$, the covering fiber is the preimage
+\[
+F_b = \pi^{-1}(b) = \{b,\; b+4\} \subset \Zmod{8}.
+\]
+This is a set of $d = 2$ elements (the covering degree), corresponding to the two vibrational phases of the primitive vibration in scalar dimension~3 (postulate~P4).
+\end{definition}
+
+The two elements of $F_b$ are physically distinct: they represent the two phases of the vibrational motion that occupies one of the three scalar dimensions. $\ket{s_1}$ corresponds to the vibration at phase~$0$ (one half-cycle) and $\ket{s_2}$ corresponds to the vibration at phase~$\pi$ (the other half-cycle). The kernel of $\pi$ acts by exchanging these two phases:
+\[
+\Omega\ket{s_1} = \ket{s_2}, \qquad \Omega\ket{s_2} = \ket{s_1}, \qquad \Omega^2 = \Id.
+\]
+
+\subsection{Canonical representation of the fiber}
+
+The jump from a two-element set to a vector space is the point at which the paper is most vulnerable to the charge of importing QM-shaped tools. The following proposition makes the jump visible and earned.
+
+\begin{proposition}[Canonical faithful representation]
+\label{prop:canonical-rep}
+The minimal real linear representation that (i) faithfully carries the kernel action $\Omega$ (two distinct eigenvalues, $\pm 1$) and (ii) faithfully carries the quarter-turn symmetry of the vibrational cycle is unique up to isomorphism, is two-dimensional, and admits a unique compatible complex structure.
+\end{proposition}
+
+\begin{proof}
+We proceed in four steps.
+
+\textit{Step~1 (Dimension).}
+The kernel $K = \ker(\pi) \cong \Zmod{2}$ acts freely and transitively on the two-element fiber $F_b$. Any faithful linear representation of $\Zmod{2}$ over $\mathbb{R}$ that distinguishes the two elements requires at least two linearly independent basis vectors (one per element). A one-dimensional representation would identify $\Omega$ with $\pm 1$ acting on $\mathbb{R}$, but then $\ket{s_1}$ and $\ket{s_2} = \Omega\ket{s_1} = -\ket{s_1}$ are scalar multiples of each other, losing the physical distinction between the two vibrational phases. Therefore $\dim_\mathbb{R} V_b \geq 2$.
+
+A two-dimensional representation suffices: define $V_b = \mathrm{span}_\mathbb{R}\{\ket{s_1}, \ket{s_2}\}$ with inner product $\braket{s_i}{s_j} = \delta_{ij}$. The kernel acts as the permutation matrix $\Omega\ket{s_1} = \ket{s_2}$, $\Omega\ket{s_2} = \ket{s_1}$, which has eigenvalues $+1$ and $-1$. No lower-dimensional faithful representation exists; therefore $\dim_\mathbb{R} V_b = 2$.
+
+\textit{Step~2 (Quarter-turn).}
+The vibrational cycle in scalar dimension~3 is a periodic motion (P2: two senses per scalar dimension; P4: vibrational occupation). Representing this cycle as planar rotation in $\mathbb{R}^2$, the two phases are separated by a half-turn ($\pi$ radians). Define $J: V_b \to V_b$ as rotation by $\pi/2$. This is the unique orientation-preserving isometry of $V_b$ satisfying:
+\[
+J^2 = -\Id, \qquad \braket{Jv}{v} = 0 \quad \text{for all } v \in V_b.
+\]
+The uniqueness of $J$ (up to sign, corresponding to orientation choice) follows from the fact that the only orthogonal transformations of $\mathbb{R}^2$ satisfying $J^2 = -\Id$ are rotations by $\pm\pi/2$.
+
+\textit{Step~3 (Complex structure).}
+Define $i \cdot v \coloneqq Jv$ for all $v \in V_b$. This satisfies $i^2 \cdot v = J^2 v = -v$, as required for the imaginary unit. Under this complex structure, $V_b \cong \mathbb{C}^1$ with the identification $\ket{s_2} = J\ket{s_1} = i\ket{s_1}$.
+
+\textit{Step~4 (Uniqueness).}
+The only linear operator on $\mathbb{R}^2$ that is (a) orthogonal, (b) satisfies $J^2 = -\Id$, and (c) is compatible with the inner product ($\braket{Jv}{v} = 0$) is $J = \pm R_{\pi/2}$ (rotation by $\pm\pi/2$). The two signs correspond to the two orientations of $V_b$, which are physically equivalent (choice of ``which phase is first''). The complex structure is therefore canonical, not optional.
+\end{proof}
+
+\begin{corollary}
+\label{cor:complexification-canonical}
+Complexification of the covering fiber via $J^2 = -\Id$ is a structural consequence of the covering geometry and vibrational cycle. It is not an assumption imported from quantum mechanics.
+
+\textit{Status: \textbf{T}.}
+\end{corollary}
+
+\begin{remark}[Why complex numbers appear in the formalism]
+The imaginary unit $i$ is the representation-theoretic consequence of directional energy in the time region. Inverse speed (energy) in the time region is ``directional'' in the three-dimensional temporal frame (it has a phase from the vibrational cycle), and directional quantities in a 2D subspace are naturally represented by complex numbers.
+\end{remark}
+
+\begin{remark}[Hurwitz consistency check]
+The Hurwitz theorem~\cite{Hurwitz1898} states that only $\mathbb{R}$, $\mathbb{C}$, $\mathbb{H}$, and $\mathbb{O}$ admit a composition algebra. Since $\dim_\mathbb{R} V_b = 2$, $\mathbb{C}$ is the unique composition algebra of the correct dimension. This is a consistency check, not part of the derivation, but it confirms that no alternative to complex amplitudes exists for a 2D fiber.
+\end{remark}
+
+\begin{remark}[Complex vs.\ quaternion wave functions]
+Nehru~\cite{Nehru1997} shows that the one-dimensional zone of the time region (electric sector, 1D rotation) requires complex wave functions $\phi = \{\phi_1, i\phi_2\}$, while the three-dimensional zone (magnetic sector, 2D rotation) requires quaternion wave functions $\psi = \{\psi_a, i\psi_c, j\psi_b, k\psi_d\}$ with Born-rule density $\psi^*\psi = \psi_a^2 + \psi_b^2 + \psi_c^2 + \psi_d^2$. This is consistent with the covering-fiber structure: the electric fiber $V_b \cong \mathbb{C}^1$ supports complex amplitudes, while the full magnetic structure (two 2D rotational dimensions) would require a quaternionic extension. The present paper works in the electric sector ($\mathbb{C}$); the quaternionic extension is identified as an open task (\S\ref{sec:open-tasks}).
+\end{remark}
+

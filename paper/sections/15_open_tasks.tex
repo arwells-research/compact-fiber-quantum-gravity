@@ -1,0 +1,48 @@
+%===================================================================
+\section{Open Formalization Tasks}
+\label{sec:open-tasks}
+%===================================================================
+
+\begin{enumerate}
+\item \textbf{Time-region dynamics for the kernel component.} The structural dissolution of the measurement problem (\S\ref{sec:dissolution}) identifies the kernel component of the fiber state as the information that determines individual outcomes. Whether this component evolves deterministically or stochastically at the fiber level is a question about the completeness of the time-region mechanics, not about the measurement process. Resolving this would either (a) make individual-outcome prediction possible in principle (if deterministic), or (b) identify the fiber level as the deepest level at which irreducible randomness enters (if stochastic).
+
+\item \textbf{Continuous observables.} The identification of $L^2(\mathbb{R}^+)$ as the time-region representation space needs formal boundary-condition treatment at $\rho = 0$.
+
+\item \textbf{Decoherence dynamics.} A quantitative criterion for ``acquisition of independent motion'' from the displacement algebra, beyond the phenomenological $\eta = T_2/T_{\mathrm{osc}}$ criterion.
+
+\item \textbf{Quaternion extension.} Nehru~\cite{Nehru1997} shows that the three-dimensional zone of the time region (2D rotation, the magnetic sector) requires quaternion wave functions $\psi = \{\psi_a, i\psi_c, j\psi_b, k\psi_d\}$ rather than complex ones. The relationship between this quaternion structure and the covering-fiber geometry of Paper~I has not yet been formalized. This may bear on the extension of the present framework to baryon and nuclear structure.
+
+\item \textbf{Spatial metric second-order structure.} The reciprocal partition (\S\ref{sec:reciprocal-partition}) uniquely determines the temporal metric $g_{00}$ and the first-order spatial metric ($\gamma = 1$). The second-order spatial metric depends on how the reciprocal postulate applies to the three-dimensional spatial sector, which involves a subtlety (spatial is inherently 3D, temporal is 1D) not resolved by the arguments of \S\ref{sec:ppn}. The simplest reciprocal identification gives $g_{rr} = ((1+u)/(1-u))^2$, which differs from the GR isotropic form $(1+u)^4$ at order~$u^2$. The difference is undetectable at Solar System scales ($u \sim 10^{-8}$) but predicts $\sim 1.4\%$ deviation in spatial geometry at neutron star surfaces ($u \sim 0.1$).
+
+\item \textbf{Effective field equations.} The RST effective metric (\S\ref{sec:reciprocal-partition}) passes all PPN tests, but the field equation it satisfies has not been derived. The temporal component $g_{00} = -((1-u)/(1+u))^2$ and the spatial structure (once the second-order form is determined) define a specific metric; computing the Ricci tensor of this metric and identifying the corresponding field equation is a mechanical but non-trivial task. Whether the result is the Einstein field equation (in which case the RST provides an alternative derivation of GR) or a modified field equation (in which case the RST makes additional predictions beyond the PPN level) is an open question.
+
+\item \textbf{Gravitational wave polarization and radiation.} The coordinate-time mechanism predicts gravitational wave speed~$= c$ (\S\ref{sec:gw-speed}), consistent with LIGO/Virgo observations. The number of independent polarization modes and the quadrupole radiation formula require extending the scalar-motion formalism to describe time-varying mass distributions and their coordinate-time fields.
+\end{enumerate}
+
+%===================================================================
+% APPENDIX
+%===================================================================
+
+\appendix
+
+\section{Bell/CHSH Computation Details}
+\label{app:bell}
+
+\subsection{Photon polarization}
+
+The joint state is $\ket{\Psi} = (\ket{s_1 s_2} - \ket{s_2 s_1})/\sqrt{2}$.
+
+Alice measures at angle $0$, Bob at angle $\theta$. Computing the amplitude $A(+,+)$:
+\begin{align*}
+A(+,+) &= (\bra{s_1} \otimes \bra{m_+^B(\theta)})\ket{\Psi} \\
+&= \frac{1}{\sqrt{2}}[\braket{s_1}{s_1}\braket{m_+^B}{s_2} - \braket{s_1}{s_2}\braket{m_+^B}{s_1}] \\
+&= \frac{1}{\sqrt{2}}[1 \cdot \sin\theta - 0] = \frac{\sin\theta}{\sqrt{2}}.
+\end{align*}
+Similarly: $A(+,-) = \cos\theta/\sqrt{2}$, $A(-,+) = -\cos\theta/\sqrt{2}$, $A(-,-) = \sin\theta/\sqrt{2}$.
+
+CHSH at optimal angles: $S = E(\pi/8) + E(3\pi/8) + E(\pi/8) - E(-\pi/8) = 2\sqrt{2}$.
+
+\subsection{Classical hidden-variable bound}
+
+For hidden variable $\lambda$ (shared polarization angle):
+\[

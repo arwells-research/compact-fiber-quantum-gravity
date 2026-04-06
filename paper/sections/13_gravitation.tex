@@ -1,0 +1,319 @@
+%===================================================================
+\section{Gravitation as Coordinate-Time Projection}
+\label{sec:gravitation}
+%===================================================================
+
+Quantum mechanics is one of two effective descriptions that emerge from the RST postulates. The other is gravitation. Both arise from projections that discard structure, but the projections are different:
+
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+\textbf{Effective theory} & \textbf{Projection} & \textbf{What is lost} \\
+\midrule
+Quantum mechanics & Covering map $\pi: \Zmod{8} \to \Zmod{4}$ & Kernel (vibrational phase) \\
+General relativity & $3{+}3 \to 3{+}1$ (clock time only) & Coordinate time ($3v^2/c^2$) \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+This section demonstrates competency of the coordinate-time mechanism by reproducing the four classical tests of GR, deriving the PPN parameters $\beta = \gamma = 1$, establishing the equivalence principle, and identifying two testable second-order deviations from GR. The galactic-scale consequences of the gravitational limit and the coordinate-time mechanism---including the relationship between $R^{16}$ and the observed acceleration scale of galaxy rotation curves---are the subject of a companion paper.
+
+\subsection{Coordinate-time mechanism}
+\label{sec:coord-time-mechanism}
+
+The three-dimensionality of time (P1 applied reciprocally via the reciprocal postulate) implies that the total time at any location comprises clock time (the uniform progression) plus three-dimensional \textit{coordinate time}, analogous to three-dimensional coordinate space. Gravitation, being a three-dimensional scalar motion of speed~$v$ with
+\begin{equation}
+\label{eq:escape}
+v^2 = \frac{GM}{r},
+\end{equation}
+produces a coordinate-time accumulation rate of $3v^2/c^2$ per unit of clock time---one factor of $v^2/c^2$ per scalar dimension~\cite{Nehru1985}.
+
+\begin{equation}
+\label{eq:coord-time}
+\frac{dt_c}{dt} = \frac{3v^2}{c^2} = \frac{3GM}{rc^2}.
+\end{equation}
+
+\subsection{Equivalence principle}
+\label{sec:equivalence}
+
+\begin{proposition}[Weak equivalence principle]
+\label{prop:equivalence}
+The gravitational acceleration of a scalar-motion entity is independent of its displacement structure. Gravitational and inertial mass are identical.
+\end{proposition}
+
+\begin{proof}
+\textit{Step~1 (Inertial mass is total displacement content).}
+By P1, motion exists in discrete units. The resistance of a scalar-motion entity to change in its state of motion is determined by its total displacement content: the number of occupied displacement steps across the three scalar dimensions. Mass has RST dimensions~$t^3/s^3$ (one factor of $t/s$ per scalar dimension). The total displacement content is specified by the entity's position on the compact fiber~$F$, through the displacement triple $(a,b,c)$.
+
+\textit{Step~2 (Gravitation acts on displacement content, not on a separate charge).}
+Gravitation is three-dimensional scalar motion directed inward (Larson, point~34 of~\cite{Larson1979}). The scalar progression (P5) is universal outward motion at unit speed. Both are properties of motion itself, not of a coupling between motion and a separate field. The gravitational acceleration $a = GM/r^2$ depends on the source mass~$M$ and the distance~$r$, but not on any property of the test entity.
+
+\textit{Step~3 (Identity, not equality).}
+The standard framework treats gravitational mass~$m_g$ and inertial mass~$m_i$ as two quantities that happen to be equal, confirmed experimentally to~$\sim\!10^{-15}$ (E\"otv\"os-type experiments) but not explained by GR---it is an input. The RST does not contain two separate concepts: there is one quantity---total scalar displacement content---that determines both the entity's resistance to acceleration and the gravitational motion it sources. The equivalence principle is an identity of the displacement algebra, not a contingent equality.
+
+\textit{Status: \textbf{T}.} Step~1 from P1 and the RST definition of mass. Step~2 from the identification of gravitation as scalar motion. Step~3 is structural.
+\end{proof}
+
+\begin{remark}[Strong equivalence principle]
+The strong form (local equivalence for all laws including self-gravitating systems) requires that gravitational binding energy contributes to inertial mass identically to other mass. In the RST, binding energy is displacement content of the same dimensional type ($t^3/s^3$). The strong principle follows from the same argument, with quantitative verification provided by the Nordtvedt parameter derived below ($\eta = 0$). \textit{Status: \textbf{S}.}
+\end{remark}
+
+\subsection{Reciprocal partition and the effective metric}
+\label{sec:reciprocal-partition}
+
+Define the dimensionless gravitational potential
+\begin{equation}
+\label{eq:x-def}
+x \equiv \frac{GM}{rc^2}, \qquad u \equiv \frac{x}{2} = \frac{GM}{2rc^2}.
+\end{equation}
+
+The coordinate-time mechanism (Eq.~\ref{eq:coord-time}) produces a total accumulation rate of~$3x$ per unit clock time, distributed at~$x$ per scalar dimension. The fundamental RST postulate is that space and time are reciprocal aspects of motion. When gravitation produces coordinate time, the reciprocal postulate requires the effect to be partitioned symmetrically between its temporal and spatial manifestations:
+
+\begin{itemize}
+\item The temporal component is dilated by a factor $(1 - u)$: less proper time per unit coordinate time, because coordinate time absorbs part of the progression.
+\item The spatial component is contracted by a factor $(1 + u)$: more coordinate space per unit proper space, reciprocal to the temporal effect.
+\end{itemize}
+
+The factor $1/2$ (i.e., $u = x/2$) is forced by the reciprocal postulate: if the total gravitational effect is~$x$ and space and time enter symmetrically, the partition is $x/2$ to each. Any asymmetric partition would break the reciprocity.
+
+The effective clock rate (proper time per coordinate time) is the ratio:
+\begin{equation}
+\label{eq:rst-clock}
+\frac{d\tau}{dt} = \frac{1 - u}{1 + u} = \frac{1 - x/2}{1 + x/2}.
+\end{equation}
+
+The effective metric for a static, spherically symmetric mass is:
+\begin{equation}
+\label{eq:rst-metric}
+g_{00} = -\left(\frac{1 - u}{1 + u}\right)^{\!2}, \qquad
+g_{rr} = 1 + 2\gamma\, x + O(x^2),
+\end{equation}
+where $g_{00}$ is derived from the reciprocal partition (status~\textbf{T}) and the spatial metric is constrained to have $\gamma = 1$ at first order by the reciprocal postulate (status~\textbf{S}). The second-order spatial structure depends on how the reciprocal postulate applies to the three-dimensional spatial metric and is not uniquely determined by the arguments of this section (status~\textbf{O}).
+
+\begin{remark}[Correction to the Nehru redshift formula]
+\label{rem:nehru-correction}
+The gravitational redshift formula $f'/f = 1/(1+x)$ (Nehru~\cite{Nehru1981b}) is the first-order approximation: $1/(1+x) \approx 1 - x$. The reciprocal-partition formula $f'/f = (1-u)/(1+u) = (1-x/2)/(1+x/2) \approx 1 - x$ agrees at first order. They diverge at second order: $1/(1+x) = 1 - x + x^2 - \cdots$ versus $(1-x/2)/(1+x/2) = 1 - x + x^2/2 - \cdots$. The Nehru formula corresponds to $g_{00} = -1/(1+x)^2$, giving PPN parameter $\beta = 3/2$, which is excluded by lunar laser ranging ($|\eta| < 4.4 \times 10^{-4}$ requires $\beta = 1$). The reciprocal partition gives $\beta = 1$ and passes all current tests. The first-order results (all four classical tests below) are unchanged.
+\end{remark}
+
+\subsection{PPN parameters}
+\label{sec:ppn}
+
+Expanding $g_{00}$ from Eq.~\eqref{eq:rst-metric}:
+\begin{equation}
+g_{00} = -\left(\frac{1 - u}{1 + u}\right)^{\!2} = -(1 - 2x + 2x^2 - \tfrac{5}{2}x^3 + \cdots).
+\end{equation}
+Comparing with the PPN form $g_{00} = -(1 - 2x + 2\beta\,x^2 + \cdots)$:
+\begin{equation}
+\boxed{\beta_{\mathrm{RST}} = 1.}
+\end{equation}
+
+The spatial metric at first order gives $g_{rr} = 1 + 2x + O(x^2)$, so:
+\begin{equation}
+\boxed{\gamma_{\mathrm{RST}} = 1.}
+\end{equation}
+
+These are identical to the GR values. The Nordtvedt parameter is $\eta = 4\beta - \gamma - 3 = 0$.
+
+\textit{Status:} $\beta = 1$ is \textbf{T} (from the reciprocal partition, Eq.~\ref{eq:rst-clock}). $\gamma = 1$ is \textbf{S} (from the reciprocal postulate applied to the spatial metric at first order).
+
+\subsection{Four classical tests}
+\label{sec:classical-tests}
+
+\subsubsection{Perihelion precession}
+
+For a planet on an elliptical orbit with semi-latus rectum $l = a(1-e^2)$, the coordinate-time accumulation over one revolution is~\cite{Nehru1985}:
+\begin{equation}
+\delta = \frac{3GM}{lc^2} \times 2\pi = \frac{6\pi GM}{a c^2(1-e^2)} \quad \text{radians/revolution.}
+\end{equation}
+This is identical to the general-relativistic result. For Mercury: $\delta = 42.99''$/century, matching the observed $42.98 \pm 0.04''$/century.
+
+The PPN combination $(2 + 2\gamma - \beta)/3 = 1$ confirms that the first-order precession formula is consistent with the full metric. The $\beta$ correction enters at relative order $x \sim 10^{-8}$ for Mercury, far below measurement precision.
+
+\textit{Status: \textbf{T}.}
+
+\subsubsection{Gravitational deflection of light}
+
+For a photon grazing a mass $M$ at closest approach $R_0$, the coordinate-time accumulation produces a spatial displacement. Including the interaction cross-section for unpolarized radiation ($\sigma = 2/\pi$, averaged over all polarization orientations)~\cite{Nehru1981}:
+\begin{equation}
+\label{eq:deflection}
+\delta = 2\pi \frac{v_0^2}{c^2} \times \frac{2}{\pi} = \frac{4GM}{R_0 c^2}.
+\end{equation}
+This matches the general-relativistic prediction: $\delta = 1.751''$ for light grazing the Sun.
+
+\textit{Status: \textbf{T}.}
+
+\begin{remark}[Polarization-dependent deflection: a distinguishing prediction]
+\label{rem:polarization}
+For polarized radiation, the interaction cross-section depends on the angle $\phi$ between the plane of polarization and the direction of gravity~\cite{Nehru1981}:
+\begin{equation}
+\delta_p = \frac{2\pi GM}{R_0 c^2}\cos\phi.
+\end{equation}
+GR predicts no polarization dependence. Quantitatively: for light grazing the Sun, the unpolarized deflection is $1.751''$. A fully polarized beam at $\phi = 0$ (polarization parallel to gravity) would be deflected by $2\pi GM/(R_0 c^2) = 2.750''$; at $\phi = 45^\circ$, by $1.945''$; at $\phi = 90^\circ$ (perpendicular), by $0''$. The difference between polarized ($\phi = 0$) and unpolarized deflection is $\sim 57\%$---far above the current VLBI precision of $\sim 0.02\%$. This is a qualitative difference: GR predicts zero polarization dependence, the RST predicts a large $\cos\phi$ modulation. \textit{Status: \textbf{E}.}
+\end{remark}
+
+\subsubsection{Gravitational redshift}
+
+The effective clock rate from the reciprocal partition (Eq.~\ref{eq:rst-clock}) gives a frequency ratio:
+\begin{equation}
+\label{eq:redshift}
+\frac{f'}{f} = \frac{1 - u}{1 + u} = \frac{1 - GM/(2rc^2)}{1 + GM/(2rc^2)}.
+\end{equation}
+At first order, $f'/f \approx 1 - GM/(rc^2)$, matching the GR result. The two predictions diverge at second order (see \S\ref{sec:second-order-redshift}).
+
+\textit{Status: \textbf{T} at first order.}
+
+\subsubsection{Shapiro time delay}
+
+The coordinate speed of light in the RST effective metric is:
+\begin{equation}
+v_{\mathrm{light}} = c \times \sqrt{\frac{-g_{00}}{g_{rr}}} \approx c\,(1 - 2x) \quad \text{at first order.}
+\end{equation}
+The Shapiro delay for a signal passing near a mass~$M$ at closest approach~$d$ is:
+\begin{equation}
+\Delta t = \frac{(1 + \gamma) \cdot 2GM}{c^3} \ln\!\left(\frac{4r_1 r_2}{d^2}\right) = \frac{4GM}{c^3} \ln\!\left(\frac{4r_1 r_2}{d^2}\right),
+\end{equation}
+where $r_1$ and $r_2$ are the distances of emitter and receiver from the central mass, and $\gamma = 1$ has been used. This is identical to the GR prediction and is verified by the Cassini spacecraft measurement to relative precision $\sim 10^{-5}$~\cite{Bertotti2003}.
+
+\textit{Status: \textbf{T}.}
+
+\subsection{Observational summary: Solar System tests}
+\label{sec:solar-tests}
+
+\begin{center}
+\begin{tabular}{llll}
+\toprule
+\textbf{Test} & \textbf{RST} & \textbf{GR} & \textbf{Precision} \\
+\midrule
+Perihelion precession & $42.99''$/century & $42.98''$/century & $\pm 0.04''$ \\
+Light deflection & $4GM/(R_0 c^2)$ & $4GM/(R_0 c^2)$ & $\sim 0.02\%$ \\
+Gravitational redshift & $1 - x + O(x^2)$ & $1 - x + O(x^2)$ & $\sim 10^{-4}$ \\
+Shapiro delay & $(4GM/c^3)\ln(\cdots)$ & $(4GM/c^3)\ln(\cdots)$ & $\sim 10^{-5}$ \\
+Cassini ($\gamma$) & $\gamma = 1$ & $\gamma = 1$ & $|\gamma - 1| < 2.3 \times 10^{-5}$ \\
+Nordtvedt ($\eta$) & $\eta = 0$ & $\eta = 0$ & $|\eta| < 4.4 \times 10^{-4}$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+All six Solar System tests are passed. The RST and GR predictions are identical through first order in $x = GM/(rc^2)$.
+
+\subsection{Second-order predictions: where RST and GR diverge}
+\label{sec:second-order-redshift}
+
+The RST and GR effective metrics agree at first order but diverge at second order. Two predictions are cleanly falsifiable.
+
+\subsubsection{Second-order gravitational redshift}
+
+\begin{align}
+\text{RST:} \quad f'/f &= \frac{1 - x/2}{1 + x/2} = 1 - x + \tfrac{1}{2}x^2 - \tfrac{1}{4}x^3 + \cdots, \label{eq:rst-redshift-series} \\
+\text{GR:} \quad f'/f &= \sqrt{1 - 2x} = 1 - x - \tfrac{1}{2}x^2 - \tfrac{1}{2}x^3 - \cdots. \label{eq:gr-redshift-series}
+\end{align}
+
+The second-order coefficients have opposite signs: $+\frac{1}{2}x^2$ (RST) versus $-\frac{1}{2}x^2$ (GR). The relative difference scales as~$x^2$:
+
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+\textbf{System} & $x = GM/(rc^2)$ & \textbf{Relative diff.} & \textbf{Detectability} \\
+\midrule
+Sun & $2 \times 10^{-6}$ & $\sim 10^{-12}$ & Not detectable \\
+Sirius~B & $2.6 \times 10^{-4}$ & $\sim 10^{-4}$ & Marginal \\
+Neutron star & $\sim 0.2$ & $\sim 5.6\%$ & Detectable \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For a neutron star with $x \approx 0.2$: RST predicts $f'/f = 0.818$; GR predicts $f'/f = 0.775$. X-ray spectroscopy of redshifted absorption lines from neutron star surfaces (current precision $\sim 5\%$ for some sources) provides a viable test. \textit{Status: \textbf{E}.}
+
+\subsubsection{Polarization-dependent deflection}
+
+As noted in Remark~\ref{rem:polarization}, the RST predicts a $\cos\phi$ dependence of light deflection on polarization angle, while GR predicts none. A single VLBI measurement comparing deflection of polarized radio sources at different polarization angles near the Sun would falsify one theory or the other. \textit{Status: \textbf{E}.}
+
+\subsection{Gravitational wave speed}
+\label{sec:gw-speed}
+
+Changes in the gravitational configuration propagate through the scalar progression, which operates at unit speed~$c$ (P5). The speed of gravitational disturbances is therefore $v_{\mathrm{gw}} = c$, consistent with the LIGO/Virgo measurement $|v_{\mathrm{gw}}/c - 1| < 10^{-15}$ from the binary neutron star merger GW170817/GRB~170817A~\cite{LIGO2017}. The polarization structure and quadrupole radiation formula require treatment of the tensorial content of the coordinate-time field and are deferred.
+
+\textit{Status:} Speed is \textbf{S} (structural consequence of P5). Polarization and radiation formula are \textbf{O}.
+
+\subsection{The gravitational limit}
+\label{sec:grav-limit}
+
+The RST postulates predict a characteristic feature absent from general relativity: the \textit{gravitational limit} (Larson, point~37 of~\cite{Larson1979}). Because the scalar progression is always outward at unit speed and gravitation is inward with magnitude decreasing as~$r^{-2}$, the two motions reach equality at some distance~$r_{\mathrm{GL}}$. Beyond this distance, the net motion is outward. The gravitational limit is a function of the central mass; its quantitative consequences for galactic dynamics are a target for the companion paper on rotation curves.
+
+\textit{Status: \textbf{S}} for the existence of the limit (structural consequence of the progression and gravitational speed profiles). \textbf{O} for the quantitative application to rotation curves.
+
+\subsection{The hierarchy ratio}
+\label{sec:hierarchy}
+
+The RST framework does not have independent coupling constants that require fine-tuning.
+
+\textit{(i) Forces are not fundamental.} Gravitation is three-dimensional scalar motion inward (Larson, point~34). Electric charge is one-dimensional rotational vibration (points~114--117). These are different kinds of motion, not different instances of the same kind, and their ``strengths'' are not comparable in the way that $\alpha/\alpha_G \approx 10^{36}$ suggests.
+
+\textit{(ii) Physical constants are not independent.} In the RST, there are only two independent quantities: the natural unit of space ($s_{\mathrm{nat}} = 4.559 \times 10^{-8}$~m) and the natural unit of time ($t_{\mathrm{nat}} = 1.521 \times 10^{-16}$~s). All physical constants are derived from these plus the inter-regional ratio $R = 156.444$ and the fiber structure.
+
+\textit{(iii) The power $R^{16}$ appears in the dimensional analysis.} The inter-regional ratio raised to the sixteenth power, $R^{16} \approx 1.29 \times 10^{35}$, arises naturally when connecting the natural acceleration scale $a_{\mathrm{nat}} = s_{\mathrm{nat}}/t_{\mathrm{nat}}^2$ to conventional gravitational scales through the dimensional structure of mass ($t^3/s^3$). This is suggestive of the observed electromagnetic-to-gravitational coupling ratio $\alpha/\alpha_G \approx 10^{36}$, but the exact relationship requires deriving $G$ from the natural unit system, which has not been completed.
+
+\textit{Status: \textbf{O}.} The structural ingredients are in place (derived constants, dimensional analysis, the $R^{16}$ scale), but closing the hierarchy argument requires the $G$ derivation. The quantitative relationship between $R^{16}$ and the galactic acceleration scale is developed in the companion paper on rotation curves.
+
+\subsection{What the gravitational section does not claim}
+\label{sec:grav-falsification}
+
+The gravitational program is staged. This section demonstrates that the coordinate-time mechanism reproduces all four classical tests and all current precision Solar System constraints ($\beta = \gamma = 1$, $\eta = 0$). It does not derive the Einstein field equations, does not treat gravitational wave polarization or radiation, and does not address the strong-field regime. These are identified as open formalization tasks.
+
+Two predictions are cleanly falsifiable with current or near-term technology:
+\begin{enumerate}
+\item \textbf{Polarization-dependent deflection.} A VLBI measurement of polarized vs.\ unpolarized radio source deflection near the Sun at current precision ($\sim 0.02\%$) would confirm or rule out the $\cos\phi$ dependence.
+\item \textbf{Second-order gravitational redshift.} X-ray spectroscopy of neutron star surfaces could distinguish the RST prediction $f'/f = (1-x/2)/(1+x/2)$ from the GR prediction $f'/f = \sqrt{1-2x}$ at the $\sim 5\%$ level for $x \approx 0.2$.
+\end{enumerate}
+Either measurement returning the GR prediction would falsify the coordinate-time mechanism as the origin of these effects.
+
+\subsection{Structural parallel with quantum mechanics}
+\label{sec:grav-parallel}
+
+The two effective descriptions share a common logical structure:
+\begin{enumerate}
+\item Both arise from projections that discard temporal structure.
+\item Both reproduce the standard theory's predictions within their first-order domains.
+\item Both produce testable deviations where the projection breaks down or where second-order effects become accessible.
+\item Both are derived from the same postulates without importing the structures they explain.
+\end{enumerate}
+
+The quantum-mechanical projection (through $\pi$) discards the covering kernel and produces the Born-rule probability structure. The gravitational projection (from $3{+}3$ to $3{+}1$) discards coordinate time and produces the effective metric structure. Neither projection is more fundamental than the other; both are consequences of the observer's anchorage in the three-dimensional spatial reference frame.
+
+\subsection{Gravitational program status}
+\label{sec:grav-status}
+
+\begin{center}
+\begin{tabular}{lcp{7cm}}
+\toprule
+\textbf{Claim} & \textbf{Status} & \textbf{Depends on / Note} \\
+\midrule
+Newtonian limit ($v^2 = GM/r$) & \textbf{T} & 3D scalar motion inward \\
+Equivalence principle & \textbf{T} & Identity of gravitational and inertial mass (Prop.~\ref{prop:equivalence}) \\
+Perihelion precession ($42.99''$) & \textbf{T} & Coordinate-time rate $3v^2/c^2$ \\
+Light deflection ($4GM/R_0c^2$) & \textbf{T} & Coordinate-time $+$ cross-section \\
+Gravitational redshift (1st order) & \textbf{T} & Reciprocal partition \\
+PPN $\beta = 1$ & \textbf{T} & Reciprocal partition of gravitational potential \\
+Shapiro time delay & \textbf{T} & $\gamma = 1$ $+$ coordinate light speed \\
+Nordtvedt $\eta = 0$ & \textbf{T} & $\beta = \gamma = 1$ \\
+\midrule
+PPN $\gamma = 1$ (1st order) & \textbf{S} & Reciprocal postulate on spatial metric \\
+Strong equivalence principle & \textbf{S} & Same displacement-content argument $+$ $\eta = 0$ \\
+GW speed $= c$ & \textbf{S} & Progression speed (P5) \\
+\midrule
+Coordinate-time mechanism & \textbf{I} & Identification of $3{+}3 \to 3{+}1$ projection \\
+\midrule
+Second-order redshift & \textbf{E} & $+x^2/2$ (RST) vs.\ $-x^2/2$ (GR); testable at neutron stars \\
+Polarization-dependent deflection & \textbf{E} & $\cos\phi$ (RST) vs.\ none (GR); testable by VLBI \\
+\midrule
+Effective field equations & \textbf{O} & Metric not yet promoted to field equation \\
+GW polarization and radiation & \textbf{O} & Tensorial content of coordinate-time field \\
+Strong-field regime & \textbf{O} & Non-perturbative coordinate-time \\
+Spatial metric (2nd order) & \textbf{O} & Reciprocal postulate on 3D spatial metric \\
+$G$ from natural units & \textbf{O} & Required to close hierarchy argument \\
+Gravitational limit $\to$ rotation curves & \textbf{O} & Deferred to companion paper \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+

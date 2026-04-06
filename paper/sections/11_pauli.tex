@@ -1,0 +1,21 @@
+%===================================================================
+\section{Identical Particles and the Pauli Principle}
+\label{sec:pauli}
+%===================================================================
+
+\subsection{Reference-point structure and exchange symmetry}
+
+Two particles occupy the same reference point on the compact fiber when they share the identical displacement triple $(a,b,c)$. For such particles, spatial exchange is algebraically identical to the kernel action $\Omega$ on each fiber (Lemma~\ref{lem:no-other-map}): both operations correspond to the sheet-switching involution that the covering map $\pi$ already defines. For half-integer-spin particles (2D rotation, $4\pi$ cycle per Lemma~\ref{lem:half-angle}), $\Omega = -\Id$ in the rotational representation (Proposition~\ref{prop:canonical-rep}), so the admissible joint state must be antisymmetric under exchange. For integer-spin particles (1D rotation, $2\pi$ cycle), the exchange introduces no sign, and the admissible state is symmetric.
+
+\textit{Status: \textbf{T}.} The algebraic identification follows directly from the kernel action (Lemma~\ref{lem:no-other-map}) and the rotational representation (Proposition~\ref{prop:canonical-rep}). No additional identification step is needed.
+
+\subsection{Pauli exclusion as emergent restriction}
+
+\begin{proposition}[Pauli exclusion]
+If two identical fermions occupied the same single-particle state $\ket{\phi}$, the joint state $\ket{\phi}\otimes\ket{\phi}$ would be symmetric under exchange, violating the antisymmetry constraint. Therefore identical fermions must occupy distinct states.
+\end{proposition}
+
+\textit{Example.} Consider two electrons (displacement $0$-$0$-$(1)$, spin-$\frac{1}{2}$) in the same atom. Both share the same fiber position and reference point. The antisymmetry requirement forces them into distinct single-particle states---different $(n, l, m_l, m_s)$ quantum numbers. This is the Pauli exclusion principle, which in the RST is not an independent postulate but a consequence of the covering-sheet exchange structure applied to 2D rotational (half-integer-spin) entities.
+
+The mathematical consequence (Pauli exclusion given antisymmetry) is \textbf{T}; the physical identification of spatial exchange with sheet-switching is \textbf{S}.
+
